@@ -4,12 +4,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport"
-    content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" />
+    content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="X-UA-Compatible" content="ie=edge" />
   <title>Mesto</title>
   <link rel="icon" type="image/svg+xml" href="./assets/like-active-UHP7RI14.svg" />
-  <script type="module" crossorigin src="./assets/index-Bw4SANRF.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BdqGSUvf.css">
+  <script type="module" crossorigin src="./assets/index-Bpc7lYIv.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D2z4Cjqv.css">
 </head>
 
 <body class="page">
@@ -20,15 +20,15 @@
 
     <main class="content">
       <section class="profile page__section">
-        <div class="profile__image"></div>
+        <div class="profile__image" role="button" tabindex="0" aria-label="Изменить аватар"></div>
 
         <div class="profile__info">
           <h1 class="profile__title"></h1>
-          <button class="profile__edit-button" type="button"></button>
+          <button class="profile__edit-button" type="button" aria-label="Редактировать профиль"></button>
           <p class="profile__description"></p>
         </div>
 
-        <button class="profile__add-button" type="button"></button>
+        <button class="profile__add-button" type="button" aria-label="Добавить карточку"></button>
       </section>
 
       <section class="places page__section">
@@ -117,6 +117,14 @@
             Сохранить
           </button>
         </form>
+      </div>
+    </div>
+
+    <div class="popup popup_type_confirm-delete">
+      <div class="popup__content">
+        <button type="button" class="popup__close" aria-label="Закрыть"></button>
+        <h3 class="popup__title">Вы уверены?</h3>
+        <button type="button" class="button popup__button popup__button_confirm-delete">Да</button>
       </div>
     </div>
 
